@@ -1,0 +1,12 @@
+
+Figure out why you want to learn to code.
+Choose which coding language you want to learn first.
+Take online courses.
+Watch video tutorials.
+Read books and ebooks.
+Use tools that make learning to code easier.
+Check out how other people code.
+Complete coding projects.
+Find a mentor and a community.
+Consider enrolling in a coding boot camp.
+
